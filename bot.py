@@ -12,7 +12,7 @@ from telegram.ext import (
 )
 
 # Токен бота от BotFather
-TOKEN = "8633610765:AAFZJtUep5yXL7TlLXnk0fX1glx6RTMS4jA"
+TOKEN = "токен"
 
 # Адрес страницы, с которой берется время заката
 WEBSITE_URL = "https://world-weather.ru/pogoda/russia/nizhny_novgorod/sunrise/"
